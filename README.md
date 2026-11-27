@@ -5,21 +5,21 @@
 
 <!-- Animated Monospace Subtitle -->
 <a href="https://github.com/sarafatsadik">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Building%2C+learning%2C+and+evolving+through+technology.;Full-Stack+Web+Development+%26+Software+Engineering.;Exploring+Artificial+Intelligence+%26+Cybersecurity.;Small+steps+every+day+create+extraordinary+results." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Building%2C+learning%2C+and+evolving+through+technology.;Full-Stack+Web+Development+%26+Software+Engineering.;Exploring+Artificial+Intelligence+%26+Cybersecurity.;Algorithmic+Problem-Solving." alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- Professional Contact & Profile Badges -->
+<!-- Contact & Profile Badges -->
 <p align="center">
   <a href="https://github.com/sarafatsadik">
     <img src="https://img.shields.io/badge/GitHub-sarafatsadik-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://linkedin.com/in/sarafatsadik">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="mailto:sarafatsadik09@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sarafatsadik09%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="mailto:sarafatsadik@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://wa.me/8801327327899">
+    <img src="https://img.shields.io/badge/WhatsApp-%2B880%201327--327899-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
 </p>
 
@@ -29,16 +29,27 @@
 
 ### About Me
 
-I am a Computer Science student focused on understanding how systems operate beneath the abstraction layer, engineering practical software solutions, and refining my problem-solving discipline.
+Computer Science student passionate about technology, innovation, and leadership. Focused on understanding how technology works, building useful solutions, and continuously improving.
 
 > *"Technology is not only about writing code — it is about solving problems, creating value, and shaping the future."*
 
-| Area | Current Focus |
+#### Core Areas
+
+<p>
+  <img src="https://img.shields.io/badge/Programming-0d1117?style=flat-square&logo=gnubash&logoColor=58A6FF" alt="Programming" />
+  <img src="https://img.shields.io/badge/Algorithms-0d1117?style=flat-square&logo=thealgorithms&logoColor=58A6FF" alt="Algorithms" />
+  <img src="https://img.shields.io/badge/Web%20Development-0d1117?style=flat-square&logo=googlechrome&logoColor=58A6FF" alt="Web Development" />
+  <img src="https://img.shields.io/badge/Software%20Engineering-0d1117?style=flat-square&logo=git&logoColor=58A6FF" alt="Software Engineering" />
+</p>
+
+#### Current Focus
+
+| Area | Description |
 | :--- | :--- |
-| **Engineering** | Full-Stack Software Development & Backend Architecture |
-| **Research & Exploration** | Artificial Intelligence, Cybersecurity & Modern Web Standards |
-| **Core Foundations** | Data Structures, Algorithms & Object-Oriented Design |
-| **Methodology** | Iterative, step-by-step project development |
+| **Software Development** | Clean, maintainable code and engineering fundamentals |
+| **AI, Cybersecurity & Modern Technologies** | Exploring emerging fields and how they connect to real systems |
+| **Algorithmic Problem-Solving** | Data structures, complexity analysis, and logical reasoning |
+| **Full-Stack Projects** | Building complete applications step by step, from database to interface |
 
 ---
 
@@ -53,10 +64,14 @@ I am a Computer Science student focused on understanding how systems operate ben
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
-#### Frameworks & Libraries
+#### Frontend
 <p>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+</p>
+
+#### Backend
+<p>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
 </p>
 
@@ -109,12 +124,12 @@ flowchart LR
 
 <br/><br/>
 
-<!-- 31-Day Commit Activity Graph -->
+<!-- Activity Graph -->
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sarafatsadik&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribution%20Activity%20Graph" width="100%" alt="Contribution Activity Graph" />
 
 <br/><br/>
 
-<!-- GitHub Stats & Most Used Languages -->
+<!-- GitHub Stats & Top Languages -->
 <table>
   <tr>
     <td width="50%" align="center">

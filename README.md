@@ -115,15 +115,6 @@ flowchart LR
 
 <div align="center">
 
-<!-- GitHub Contribution Snake (Theme-Aware) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarafatsadik/sarafatsadik/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sarafatsadik/sarafatsadik/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sarafatsadik/sarafatsadik/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</picture>
-
-<br/><br/>
-
 <!-- Activity Graph -->
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sarafatsadik&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribution%20Activity%20Graph" width="100%" alt="Contribution Activity Graph" />
 
@@ -149,5 +140,4 @@ flowchart LR
 
 <!-- Animated Wave Footer -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=110&section=footer&text=Small%20steps%20every%20day%20create%20extraordinary%20results.&fontSize=15&fontColor=8b949e&fontAlignY=65" width="100%" alt="Footer Banner" />
-
 </div>

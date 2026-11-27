@@ -18,8 +18,11 @@
   <a href="https://linkedin.com/in/sarafatsadik">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:sarafatsadik@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:sarafatsadik09@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sarafatsadik09%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://wa.me/8801327327899">
+    <img src="https://img.shields.io/badge/Contact-%2B880%201327--327899-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Contact" />
   </a>
 </p>
 
